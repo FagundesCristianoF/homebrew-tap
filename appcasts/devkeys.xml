@@ -3,13 +3,13 @@
     <channel>
         <title>Devkeys</title>
         <item>
-            <title>1.10.2</title>
-            <pubDate>Sun, 22 Nov 2026 02:23:06 +0000</pubDate>
-            <sparkle:version>1.10.2</sparkle:version>
-            <sparkle:shortVersionString>1.10.2</sparkle:shortVersionString>
+            <title>1.11.0</title>
+            <pubDate>Tue, 01 Dec 2026 06:28:05 +0000</pubDate>
+            <sparkle:version>1.11.0</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/FagundesCristianoF/homebrew-tap/releases/download/devkeys-v1.10.2/Devkeys-1.10.2.zip" length="4046665" type="application/octet-stream" sparkle:edSignature="lnJuD/tKCen0mh95hnUPX4qgp4mndh/MTo4RuYAGGEcoOSOotC3tWhhiJjtt/A80Y5GLo6i4mDhNWFV4P+5yBQ=="/>
+            <enclosure url="https://github.com/FagundesCristianoF/homebrew-tap/releases/download/devkeys-v1.11.0/Devkeys-1.11.0.zip" length="4180471" type="application/octet-stream" sparkle:edSignature="h3c0W+CFVrYzwV/A0cgOLVPCeRB/MuEKnuq3w3pbPHLSotkoI/OkW3TsRm3jQQgHDIsk6bw4knfNQxQu5oxFDQ=="/>
         </item>
     </channel>
 </rss>
