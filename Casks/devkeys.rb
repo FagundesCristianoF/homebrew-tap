@@ -1,6 +1,6 @@
 cask "devkeys" do
-  version "1.11.1"
-  sha256 "1030999801242b8d181ad0512a1229795cf391cd9019ef9c308d609064153442"
+  version "1.12.0"
+  sha256 "b2569579fa8915d8aceb88abcba9cf1ddec1c315796b0be95a076943c05c0a19"
 
   # Prebuilt, Developer ID-signed and notarized app, published by CI as a
   # release asset on this (public) tap repo, because the source repo is private.
